@@ -570,9 +570,10 @@ describe("the FR talent fiche's slice", () => {
   it("is bounded to the accordions, not the whole fiche", () => {
     expect(entry.slice?.from).toBe("Salarié qualifié");
     expect(entry.slice?.to).toBe("Porteur de projet");
-    // 38,256 characters on 2026-09-16 against the fiche's 86,807; the Chercheur
-    // tab is inside, the tabs after it and the contact panel are not.
-    expect(snapshot.text!.length).toBeLessThan(40_000);
+    // 38,256 characters on 2026-09-16 against the fiche's 86,807, and 40,738
+    // on 2026-12-01 as the accordions grew; the Chercheur tab is inside, the
+    // tabs after it and the contact panel are not.
+    expect(snapshot.text!.length).toBeLessThan(45_000);
     expect(snapshot.text).toContain("Chercheur La carte de séjour « talent chercheur »");
   });
 

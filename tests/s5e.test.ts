@@ -428,7 +428,7 @@ describe("s5e — this slice moves prose, not numbers", () => {
       "es-blue-card|33085.09",
       "es-blue-card|41356.36",
       "es-highly-qualified|41356.36",
-      "fr-ict|1867.02",
+      "fr-ict|1897.35",
       "fr-talent-blue-card|59373",
       "fr-talent-innovante|39582",
       "fr-talent-mission|39582",
@@ -520,9 +520,16 @@ describe("s5e — this slice moves prose, not numbers", () => {
     // (dfd1a47): its 400 people, drawn from its dataset, with the 81 who answer
     // not_yet answering not_assessed — or, run again, not_recognised — digest
     // on this dataset to the parent's pin, 3febe1b1…3921: not one row moves.
+    //
+    // Re-pinned on 2026-12-11: the French ICT resources floor moved with the
+    // minimum wage, €1,867.02 → €1,897.35 a month, and it is a band edge of
+    // the monthly salary question. Held against master (553bfb65…f8ea) over
+    // the same 400 people, drawn identically, 199 of 9,200 rows differ, every
+    // one in gap_max alone — fr-ict 73, nl-hsm-30plus 34, nl-hsm-under30 34,
+    // nl-blue-card 34, nl-ict 24 — and no status or hard fail moves.
     const lines = seededProfiles().flatMap((p) => evaluate(dataset, p).map(rowOf));
     expect(createHash("sha256").update(lines.join("\n")).digest("hex"))
-      .toBe("553bfb65105deb1ff071582865821a709dcf6a75ba7c286a2c02762f4fb3f8ea");
+      .toBe("c11099f939f92635556fe29ac030d1d63172b1db8edeed523d37834746015958");
   });
 
   it("and the rules that read experience are the only ones that read it", () => {

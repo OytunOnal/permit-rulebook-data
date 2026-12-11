@@ -12,7 +12,7 @@ export type { Reason, ReasonRow } from "./verdict.js";
 export { quotedSpans, hasUnbalancedQuotationMark, quotedWithoutProvenance, renderableTexts, offenceMessage, proseProvenance } from "./prose.js";
 export type { ProseProvenance, QuotationOffence, RenderableKind, RenderableText } from "./prose.js";
 export { quoteLanguage, sourceUrls, unmappedSources, QUOTE_LANGUAGES, LANGUAGE_NAMES } from "./lang.js";
-export { QUOTED_NOT_SCORED, DESTINATION_FIELD, SITUATION_FIELD } from "./types.js";
+export { QUOTED_NOT_SCORED, CITIZENSHIP_FIELD, DESTINATION_FIELD, SITUATION_FIELD } from "./types.js";
 export { hostKindOf, AUTHORITY_HOSTS, CONSOLIDATED_TEXT_HOSTS } from "./hosts.js";
 export { fillRouteSlots } from "./route-slots.js";
 export { SCREEN_PLACE_PHRASES, screenPlacePhrasesIn, textsCheckedForScreenPlace } from "./screen-place.js";

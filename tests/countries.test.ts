@@ -211,13 +211,13 @@ describe("unlocks across countries", () => {
     const stuck: Profile = {
       destination: "nl", citizenship: "third_country", situation: "offer",
       age_band: "u30", qualification: "degree", experience_5y: "2plus", experience_7y: "3to5",
-      salary_eur_month: "band_2", // €1,867.02 – under €4,357: below both NL thresholds
+      salary_eur_month: "band_2", // €1,897.35 – under €4,357: below both NL thresholds
     };
     const baseline = byId(stuck);
     expect(baseline["nl-hsm-under30"].status).toBe("near");
-    expect(baseline["nl-hsm-under30"].gap_max).toBeCloseTo(4357 - 1867.02, 2);
+    expect(baseline["nl-hsm-under30"].gap_max).toBeCloseTo(4357 - 1897.35, 2);
     expect(baseline["nl-blue-card"].status).toBe("near"); // bounded even two bands down
-    expect(baseline["nl-blue-card"].gap_max).toBeCloseTo(5942 - 1867.02, 2);
+    expect(baseline["nl-blue-card"].gap_max).toBeCloseTo(5942 - 1897.35, 2);
     // One row for the number, never one per rung: the nearest band that changes
     // a verdict, which here is the one that turns the under-30 card from
     // within reach into met (isolated v1-gate critique, 2026-09-08, B3 — this

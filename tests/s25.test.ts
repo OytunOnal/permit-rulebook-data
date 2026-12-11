@@ -371,14 +371,14 @@ describe("s25 — the dataset says so in its version, and nothing else moved", (
     // OytunOnal/permit-rulebook#313's (a path's words and a precondition's
     // path), 0.8.5 ruling 28's of OytunOnal/permit-rulebook#310 (an
     // attainable answer), 0.8.6 OytunOnal/permit-rulebook#408's (a
-    // Passport-only statement), and the day is OytunOnal/permit-rulebook#421's
-    // — s23's test pins it. What this case holds is that nothing here undid the item.
+    // Passport-only statement), and the day is the French re-read's of
+    // 2026-12-11 — s23's test pins it. What this case holds is that nothing here undid the item.
     expect(datasetMeta(ds).schema_version).toBe("0.8.6");
-    expect(datasetMeta(ds).dataset_version).toBe("2026.11.17");
+    expect(datasetMeta(ds).dataset_version).toBe("2026.12.11");
     // Nothing was read at a source by the re-keying: the rules moved against
     // snapshots already held, and every quote keeps its date. The newest read
-    // came later, with the shortage card's IT path (#134).
-    expect(datasetMeta(ds).newest_retrieved_at).toBe("2026-10-21");
+    // came later, with the French quotes the watch flagged on 2026-12-01.
+    expect(datasetMeta(ds).newest_retrieved_at).toBe("2026-12-11");
     expect(validateDataset(clone()).ok).toBe(true);
   });
 
