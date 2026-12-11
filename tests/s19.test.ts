@@ -152,8 +152,9 @@ describe("s19 — Talent — chercheur enters the dataset, quoted and not scored
     // OytunOnal/permit-rulebook#310: an answer a reader can reach by acting;
     // 0.8.6 since OytunOnal/permit-rulebook#408: a Passport-only statement.
     expect(datasetMeta(ds).schema_version).toBe("0.8.6");
-    // 2026-10-21 since #134: the shortage card's IT path, read that day.
-    expect(datasetMeta(ds).newest_retrieved_at).toBe("2026-10-21");
+    // 2026-10-21 since #134: the shortage card's IT path, read that day;
+    // 2026-12-11 since the French quotes the watch flagged on 2026-12-01.
+    expect(datasetMeta(ds).newest_retrieved_at).toBe("2026-12-11");
   });
 });
 

@@ -85,13 +85,14 @@ describe("s23 — the dataset says so in its version", () => {
     // card's IT path), and OytunOnal/permit-rulebook#313 on 2026-11-10 (the
     // path words), and OytunOnal/permit-rulebook#408 on 2026-11-16 (a caveat
     // names the only passports it binds), and OytunOnal/permit-rulebook#421 on
-    // 2026-11-17 (each sentence of a page read once per route); the same-day
-    // convention keeps one stamp for every change of a day.
-    expect(datasetMeta(ds).dataset_version).toBe("2026.11.17");
+    // 2026-11-17 (each sentence of a page read once per route), and the French
+    // quotes the watch flagged on 2026-12-01, re-read on 2026-12-11; the
+    // same-day convention keeps one stamp for every change of a day.
+    expect(datasetMeta(ds).dataset_version).toBe("2026.12.11");
     // Nothing was read at a source by the copy pass: two of our own sentences
-    // moved. The newest read came later, with #134's IT path; #313 and #421
-    // read none.
-    expect(datasetMeta(ds).newest_retrieved_at).toBe("2026-10-21");
+    // moved. The newest read came later, with #134's IT path, and later again
+    // with the French re-read of 2026-12-11; #313 and #421 read none.
+    expect(datasetMeta(ds).newest_retrieved_at).toBe("2026-12-11");
   });
 });
 

@@ -77,7 +77,7 @@ describe("a card names the threshold it was actually measured against", () => {
     );
     expect(r.status).toBe("near");
     expect(appliedAmounts(r)).toEqual([3122]);
-    expect(r.gap_max).toBeCloseTo(3122 - 1867.02, 2);
+    expect(r.gap_max).toBeCloseTo(3122 - 1897.35, 2);
   });
 
   it("nothing decided yet: no path is claimed, and no quote is marked either way", () => {

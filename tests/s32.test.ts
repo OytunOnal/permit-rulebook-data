@@ -169,7 +169,7 @@ describe("s32 — the verbatim cross-check runs the other way: a shared sentence
 });
 
 describe("s32 — the dataset says so in its version", () => {
-  it("schema 0.8.6, the Passport-only statement's; the version is the latest data change's day, the newest read #134's", () => {
+  it("schema 0.8.6, the Passport-only statement's; the version is the latest data change's day, the newest read the French re-read's", () => {
     // 0.8.3 since #169: an option may be marked an arranged answer; 0.8.4
     // since OytunOnal/permit-rulebook#313: a path carries its words and a
     // precondition names its path; 0.8.5 since ruling 28 of
@@ -177,12 +177,12 @@ describe("s32 — the dataset says so in its version", () => {
     // 0.8.6 since OytunOnal/permit-rulebook#408: a statement names the only
     // passports it binds.
     expect(datasetMeta(ds).schema_version).toBe("0.8.6");
-    // 2026.11.17 since OytunOnal/permit-rulebook#421, each sentence of a page
-    // read once per route.
-    expect(datasetMeta(ds).dataset_version).toBe("2026.11.17");
+    // 2026.12.11 since the French quotes the watch flagged on 2026-12-01 were
+    // re-read; 2026.11.17 before it, OytunOnal/permit-rulebook#421's.
+    expect(datasetMeta(ds).dataset_version).toBe("2026.12.11");
     // Every quote keeps its date: the decision is which question covers a
-    // sentence already held, not a new read of it. The newest read is #134's,
-    // since #313, #408 and #421 read nothing at a source.
-    expect(datasetMeta(ds).newest_retrieved_at).toBe("2026-10-21");
+    // sentence already held, not a new read of it. The newest read is the
+    // French re-read of 2026-12-11; #313, #408 and #421 read nothing at a source.
+    expect(datasetMeta(ds).newest_retrieved_at).toBe("2026-12-11");
   });
 });

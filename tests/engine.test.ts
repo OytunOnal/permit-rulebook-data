@@ -46,7 +46,7 @@ describe("band derivation across the four countries' salary thresholds", () => {
 
   it("monthly salary bands include thresholds nested inside any-paths (NL ICT)", () => {
     expect(deriveBands(dataset, "salary_eur_month").map((b) => [b.min, b.max])).toEqual([
-      [undefined, 1635.9], [1635.9, 1867.02], [1867.02, 3122], [3122, 4357],
+      [undefined, 1635.9], [1635.9, 1897.35], [1897.35, 3122], [3122, 4357],
       [4357, 4754], [4754, 5942], [5942, undefined],
     ]);
   });
@@ -256,16 +256,16 @@ describe("provenance and meta", () => {
       // statement may name the only passports it binds (`bindsOnly`),
       // optional — additive.
       schema_version: "0.8.6",
-      // 2026.11.17: each sentence of a page is read once per route
-      // (OytunOnal/permit-rulebook#421).
-      dataset_version: "2026.11.17",
+      // 2026.12.11: the French ICT floor moved with the minimum wage and the
+      // innovative-company sentence was re-read (watch flags of 2026-12-01).
+      dataset_version: "2026.12.11",
       // A route statement is a provenanced value like any other, and so is the
       // carve-out beside it, and so is every side of a notice that reports two
       // authorities disagreeing (s8). The freshest are the IT path's four
-      // sentences, read on 2026-10-21 (#134); before them, the two sentences
-      // the free-movement notice gained for its EEA and Swiss readers, read on
-      // 2026-09-17 (s29).
-      newest_retrieved_at: "2026-10-21",
+      // sentences re-read after the watch flags of 2026-12-01 — the French ICT
+      // floor and the innovative-company condition, read on 2026-12-11; before
+      // them, the IT path's four sentences, read on 2026-10-21 (#134).
+      newest_retrieved_at: "2026-12-11",
     });
   });
 });

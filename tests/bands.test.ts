@@ -46,7 +46,7 @@ describe("bands are half-open, and say so", () => {
 
   it("the words are the arithmetic: under X, X to under Y, X or more", () => {
     expect(deriveBands(dataset, "salary_eur_month").map((b) => b.label)).toEqual([
-      "under €1,635.90", "€1,635.90 – under €1,867.02", "€1,867.02 – under €3,122",
+      "under €1,635.90", "€1,635.90 – under €1,897.35", "€1,897.35 – under €3,122",
       "€3,122 – under €4,357", "€4,357 – under €4,754", "€4,754 – under €5,942",
       "€5,942 or more",
     ]);

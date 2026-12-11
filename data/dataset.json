@@ -1,6 +1,6 @@
 {
   "schema_version": "0.8.6",
-  "dataset_version": "2026.11.17",
+  "dataset_version": "2026.12.11",
   "fields": [
     {
       "id": "destination",
@@ -2270,13 +2270,22 @@
               "op": "gte",
               "threshold_label": "resources, at the French minimum wage level",
               "threshold": {
-                "amount": 1867.02,
+                "amount": 1897.35,
                 "currency": "EUR",
                 "source_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33952",
-                "quote": "Justificatif de ressources supérieures ou égales à 1 867,02 € brut par mois",
-                "retrieved_at": "2026-09-02",
+                "quote": "Justificatif de ressources supérieures ou égales à 1 897,35 € brut par mois",
+                "retrieved_at": "2026-12-11",
                 "legal_basis": "CESEDA — carte salarié détaché ICT (fiche F33952)",
-                "history": []
+                "history": [
+                  {
+                    "amount": 1867.02,
+                    "source_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33952",
+                    "quote": "Justificatif de ressources supérieures ou égales à 1 867,02 € brut par mois",
+                    "retrieved_at": "2026-09-02",
+                    "reason": "value-changed",
+                    "checked_at": "2026-12-11"
+                  }
+                ]
               }
             }
           ],
@@ -2388,9 +2397,19 @@
               "short_reason": "an employer France recognises as innovative",
               "source": {
                 "source_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16922",
-                "quote": "Être recruté dans une jeune entreprise innovante ou une entreprise reconnue innovante par le ministère de l'économie",
-                "retrieved_at": "2026-09-07",
-                "legal_basis": "Fiche F16922 — entreprise innovante"
+                "quote": "Être recruté dans une jeune entreprise innovante ou une entreprise reconnue innovante par le ministère de l'Économie",
+                "retrieved_at": "2026-12-11",
+                "legal_basis": "Fiche F16922 — entreprise innovante",
+                "history": [
+                  {
+                    "retrieved_at": "2026-09-07",
+                    "quote": "Être recruté dans une jeune entreprise innovante ou une entreprise reconnue innovante par le ministère de l'économie",
+                    "source_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16922",
+                    "reason": "quote-corrected",
+                    "checked_at": "2026-12-11",
+                    "note": "The page now capitalises the ministry as \"ministère de l'Économie\"; the condition itself did not move."
+                  }
+                ]
               }
             },
             {
@@ -2428,9 +2447,19 @@
               "field": "fr_innovative_employer",
               "source": {
                 "source_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16922",
-                "quote": "Être recruté dans une jeune entreprise innovante ou une entreprise reconnue innovante par le ministère de l'économie",
-                "retrieved_at": "2026-09-07",
-                "legal_basis": "Fiche F16922 — entreprise innovante"
+                "quote": "Être recruté dans une jeune entreprise innovante ou une entreprise reconnue innovante par le ministère de l'Économie",
+                "retrieved_at": "2026-12-11",
+                "legal_basis": "Fiche F16922 — entreprise innovante",
+                "history": [
+                  {
+                    "retrieved_at": "2026-09-07",
+                    "quote": "Être recruté dans une jeune entreprise innovante ou une entreprise reconnue innovante par le ministère de l'économie",
+                    "source_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16922",
+                    "reason": "quote-corrected",
+                    "checked_at": "2026-12-11",
+                    "note": "The page now capitalises the ministry as \"ministère de l'Économie\"; the condition itself did not move."
+                  }
+                ]
               }
             }
           ]

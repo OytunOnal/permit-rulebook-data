@@ -58,7 +58,7 @@ describe("s5c — a reduced threshold is a second path inside the same route", (
     // exact, with its period.
     expect(r.gap_max).toBeLessThan(4357 - bandFloor);
     expect(formatEURPer(r.gap_max!, dataset.fields.find((f) => f.id === "salary_eur_month")!.period))
-      .toBe("€1,254.98/month");
+      .toBe("€1,224.65/month");
   });
 
   it("step 3: without a qualifying institution the lower-salary path is closed and the card names the fact", () => {
