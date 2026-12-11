@@ -152,16 +152,16 @@ describe("s5d — the values the routes quote are the ones they quoted before", 
         .map((p) => `${p.amount} ${p.value.quote} ${p.value.retrieved_at}`)
         .sort();
     expect(shape("nl-hsm-under30")).toEqual([
-      "3122 Highly skilled migrants reduced salary criterion € 3,122.00 2026-09-04",
-      "4357 Highly skilled migrants younger than 30 years € 4,357.00 2026-09-04",
+      "3122 Highly skilled migrants reduced salary criterion €3.122,00 2026-12-11",
+      "4357 Highly skilled migrants younger than 30 years €4.357,00 2026-12-11",
     ]);
     expect(shape("nl-hsm-30plus")).toEqual([
-      "3122 Highly skilled migrants reduced salary criterion € 3,122.00 2026-09-04",
-      "5942 Highly skilled migrants 30 years or older € 5,942.00 2026-09-04",
+      "3122 Highly skilled migrants reduced salary criterion €3.122,00 2026-12-11",
+      "5942 Highly skilled migrants 30 years or older €5.942,00 2026-12-11",
     ]);
     expect(shape("nl-blue-card")).toEqual([
-      "4754 Reduced salary criterion European Blue Card € 4,754.00 2026-09-04",
-      "5942 European Blue Card € 5,942.00 2026-09-04",
+      "4754 Reduced salary criterion European Blue Card €4.754,00 2026-12-11",
+      "5942 European Blue Card €5.942,00 2026-12-11",
     ]);
   });
 });

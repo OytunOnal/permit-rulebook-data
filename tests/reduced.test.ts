@@ -43,7 +43,7 @@ describe("s5c — a reduced threshold is a second path inside the same route", (
     expect(r.status).toBe("met");
     // The card must be able to quote the number it was measured against.
     expect(routeProvenance(r.route).map((p) => p.value.quote)).toContain(
-      "Highly skilled migrants reduced salary criterion € 3,122.00",
+      "Highly skilled migrants reduced salary criterion €3.122,00",
     );
     // One card, not two: the reduced path lives inside the salary criterion.
     expect(dataset.countries.flatMap((c) => c.routes).filter((x) => x.id.startsWith("nl-hsm")).length).toBe(2);

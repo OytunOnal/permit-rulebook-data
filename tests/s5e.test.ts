@@ -396,7 +396,8 @@ describe("s5e — the euro figure", () => {
     for (const s of carriers) {
       expect(s.source, `${s.id} states an amount`).toBeDefined();
       expect(s.source!.source_url).toMatch(/^https:\/\/ind\.nl\//);
-      expect(s.source!.quote).toMatch(/5,942/);
+      // The IND's own notation, which it changed on 2026-12-11 (€ 5,942.00 -> €5.942,00).
+      expect(s.source!.quote).toMatch(/5[.,]942/);
       expect(s.source!.retrieved_at).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     }
   });
