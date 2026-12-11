@@ -3849,10 +3849,20 @@
                         "amount": 5942,
                         "currency": "EUR",
                         "source_url": "https://ind.nl/en/required-amounts-income-requirements",
-                        "quote": "Highly skilled migrants 30 years or older € 5,942.00",
-                        "retrieved_at": "2026-09-04",
+                        "quote": "Highly skilled migrants 30 years or older €5.942,00",
+                        "retrieved_at": "2026-12-11",
                         "legal_basis": "Dutch highly skilled migrant scheme — required amounts 2026 (change every 1 January)",
-                        "history": []
+                        "history": [
+                          {
+                            "amount": 5942,
+                            "source_url": "https://ind.nl/en/required-amounts-income-requirements",
+                            "quote": "Highly skilled migrants 30 years or older € 5,942.00",
+                            "retrieved_at": "2026-09-04",
+                            "reason": "quote-corrected",
+                            "checked_at": "2026-12-11",
+                            "note": "The IND now writes its amounts in Dutch notation (€5.942,00 where it wrote € 5,942.00); the amount did not move, and the page still gives the 2026 figures."
+                          }
+                        ]
                       }
                     }
                   ]
@@ -3900,10 +3910,20 @@
                         "amount": 3122,
                         "currency": "EUR",
                         "source_url": "https://ind.nl/en/required-amounts-income-requirements",
-                        "quote": "Highly skilled migrants reduced salary criterion € 3,122.00",
-                        "retrieved_at": "2026-09-04",
+                        "quote": "Highly skilled migrants reduced salary criterion €3.122,00",
+                        "retrieved_at": "2026-12-11",
                         "legal_basis": "Dutch highly skilled migrant scheme — reduced required amount 2026 (change every 1 January)",
-                        "history": []
+                        "history": [
+                          {
+                            "amount": 3122,
+                            "source_url": "https://ind.nl/en/required-amounts-income-requirements",
+                            "quote": "Highly skilled migrants reduced salary criterion € 3,122.00",
+                            "retrieved_at": "2026-09-04",
+                            "reason": "quote-corrected",
+                            "checked_at": "2026-12-11",
+                            "note": "The IND now writes its amounts in Dutch notation (€5.942,00 where it wrote € 5,942.00); the amount did not move, and the page still gives the 2026 figures."
+                          }
+                        ]
                       }
                     }
                   ]
@@ -4101,10 +4121,20 @@
                         "amount": 4357,
                         "currency": "EUR",
                         "source_url": "https://ind.nl/en/required-amounts-income-requirements",
-                        "quote": "Highly skilled migrants younger than 30 years € 4,357.00",
-                        "retrieved_at": "2026-09-04",
+                        "quote": "Highly skilled migrants younger than 30 years €4.357,00",
+                        "retrieved_at": "2026-12-11",
                         "legal_basis": "Dutch highly skilled migrant scheme — required amounts 2026 (change every 1 January)",
-                        "history": []
+                        "history": [
+                          {
+                            "amount": 4357,
+                            "source_url": "https://ind.nl/en/required-amounts-income-requirements",
+                            "quote": "Highly skilled migrants younger than 30 years € 4,357.00",
+                            "retrieved_at": "2026-09-04",
+                            "reason": "quote-corrected",
+                            "checked_at": "2026-12-11",
+                            "note": "The IND now writes its amounts in Dutch notation (€5.942,00 where it wrote € 5,942.00); the amount did not move, and the page still gives the 2026 figures."
+                          }
+                        ]
                       }
                     }
                   ]
@@ -4152,10 +4182,20 @@
                         "amount": 3122,
                         "currency": "EUR",
                         "source_url": "https://ind.nl/en/required-amounts-income-requirements",
-                        "quote": "Highly skilled migrants reduced salary criterion € 3,122.00",
-                        "retrieved_at": "2026-09-04",
+                        "quote": "Highly skilled migrants reduced salary criterion €3.122,00",
+                        "retrieved_at": "2026-12-11",
                         "legal_basis": "Dutch highly skilled migrant scheme — reduced required amount 2026 (change every 1 January)",
-                        "history": []
+                        "history": [
+                          {
+                            "amount": 3122,
+                            "source_url": "https://ind.nl/en/required-amounts-income-requirements",
+                            "quote": "Highly skilled migrants reduced salary criterion € 3,122.00",
+                            "retrieved_at": "2026-09-04",
+                            "reason": "quote-corrected",
+                            "checked_at": "2026-12-11",
+                            "note": "The IND now writes its amounts in Dutch notation (€5.942,00 where it wrote € 5,942.00); the amount did not move, and the page still gives the 2026 figures."
+                          }
+                        ]
                       }
                     }
                   ]
@@ -4192,8 +4232,18 @@
               "text": "Change employer after you turn 30 and the €5,942.00 amount applies instead of this one. The lower amount stays with you only if the change happened while you were still under 30.",
               "source": {
                 "source_url": "https://ind.nl/en/required-amounts-income-requirements",
-                "quote": "Has the highly skilled migrant changed employers since the first permit was issued? Then this must have happened when the highly skilled migrant was still under the age of 30. Highly skilled migrant is still younger than 30: € 4,357.00 Highly skilled migrant is now 30 years or older: € 5,942.00",
-                "retrieved_at": "2026-09-02"
+                "quote": "Has the highly skilled migrant changed employers since the first permit was issued? Then this must have happened when the highly skilled migrant was still under the age of 30. Highly skilled migrant is still younger than 30: €4.357,00 Highly skilled migrant is now 30 years or older: €5.942,00",
+                "retrieved_at": "2026-12-11",
+                "history": [
+                  {
+                    "retrieved_at": "2026-09-02",
+                    "quote": "Has the highly skilled migrant changed employers since the first permit was issued? Then this must have happened when the highly skilled migrant was still under the age of 30. Highly skilled migrant is still younger than 30: € 4,357.00 Highly skilled migrant is now 30 years or older: € 5,942.00",
+                    "source_url": "https://ind.nl/en/required-amounts-income-requirements",
+                    "reason": "quote-corrected",
+                    "checked_at": "2026-12-11",
+                    "note": "The IND now writes its amounts in Dutch notation (€5.942,00 where it wrote € 5,942.00); the amount did not move, and the page still gives the 2026 figures."
+                  }
+                ]
               }
             },
             {
@@ -4437,10 +4487,20 @@
                         "amount": 5942,
                         "currency": "EUR",
                         "source_url": "https://ind.nl/en/required-amounts-income-requirements",
-                        "quote": "European Blue Card € 5,942.00",
-                        "retrieved_at": "2026-09-04",
+                        "quote": "European Blue Card €5.942,00",
+                        "retrieved_at": "2026-12-11",
                         "legal_basis": "EU Blue Card (NL) — required amounts 2026 (change every 1 January)",
-                        "history": []
+                        "history": [
+                          {
+                            "amount": 5942,
+                            "source_url": "https://ind.nl/en/required-amounts-income-requirements",
+                            "quote": "European Blue Card € 5,942.00",
+                            "retrieved_at": "2026-09-04",
+                            "reason": "quote-corrected",
+                            "checked_at": "2026-12-11",
+                            "note": "The IND now writes its amounts in Dutch notation (€5.942,00 where it wrote € 5,942.00); the amount did not move, and the page still gives the 2026 figures."
+                          }
+                        ]
                       }
                     }
                   ]
@@ -4494,10 +4554,20 @@
                         "amount": 4754,
                         "currency": "EUR",
                         "source_url": "https://ind.nl/en/required-amounts-income-requirements",
-                        "quote": "Reduced salary criterion European Blue Card € 4,754.00",
-                        "retrieved_at": "2026-09-04",
+                        "quote": "Reduced salary criterion European Blue Card €4.754,00",
+                        "retrieved_at": "2026-12-11",
                         "legal_basis": "EU Blue Card (NL) — reduced required amount 2026 (change every 1 January)",
-                        "history": []
+                        "history": [
+                          {
+                            "amount": 4754,
+                            "source_url": "https://ind.nl/en/required-amounts-income-requirements",
+                            "quote": "Reduced salary criterion European Blue Card € 4,754.00",
+                            "retrieved_at": "2026-09-04",
+                            "reason": "quote-corrected",
+                            "checked_at": "2026-12-11",
+                            "note": "The IND now writes its amounts in Dutch notation (€5.942,00 where it wrote € 5,942.00); the amount did not move, and the page still gives the 2026 figures."
+                          }
+                        ]
                       }
                     }
                   ]
@@ -4665,10 +4735,20 @@
                         "amount": 5942,
                         "currency": "EUR",
                         "source_url": "https://ind.nl/en/required-amounts-income-requirements",
-                        "quote": "Highly skilled migrants 30 years or older € 5,942.00",
-                        "retrieved_at": "2026-09-04",
+                        "quote": "Highly skilled migrants 30 years or older €5.942,00",
+                        "retrieved_at": "2026-12-11",
                         "legal_basis": "Dutch highly skilled migrant scheme — required amounts 2026",
-                        "history": []
+                        "history": [
+                          {
+                            "amount": 5942,
+                            "source_url": "https://ind.nl/en/required-amounts-income-requirements",
+                            "quote": "Highly skilled migrants 30 years or older € 5,942.00",
+                            "retrieved_at": "2026-09-04",
+                            "reason": "quote-corrected",
+                            "checked_at": "2026-12-11",
+                            "note": "The IND now writes its amounts in Dutch notation (€5.942,00 where it wrote € 5,942.00); the amount did not move, and the page still gives the 2026 figures."
+                          }
+                        ]
                       }
                     }
                   ]
@@ -4690,10 +4770,20 @@
                         "amount": 4357,
                         "currency": "EUR",
                         "source_url": "https://ind.nl/en/required-amounts-income-requirements",
-                        "quote": "Highly skilled migrants younger than 30 years € 4,357.00",
-                        "retrieved_at": "2026-09-04",
+                        "quote": "Highly skilled migrants younger than 30 years €4.357,00",
+                        "retrieved_at": "2026-12-11",
                         "legal_basis": "Dutch highly skilled migrant scheme — required amounts 2026",
-                        "history": []
+                        "history": [
+                          {
+                            "amount": 4357,
+                            "source_url": "https://ind.nl/en/required-amounts-income-requirements",
+                            "quote": "Highly skilled migrants younger than 30 years € 4,357.00",
+                            "retrieved_at": "2026-09-04",
+                            "reason": "quote-corrected",
+                            "checked_at": "2026-12-11",
+                            "note": "The IND now writes its amounts in Dutch notation (€5.942,00 where it wrote € 5,942.00); the amount did not move, and the page still gives the 2026 figures."
+                          }
+                        ]
                       }
                     }
                   ]
@@ -4846,10 +4936,20 @@
                 "amount": 1635.9,
                 "currency": "EUR",
                 "source_url": "https://ind.nl/en/required-amounts-income-requirements",
-                "quote": "These amounts are valid from 1 July 2026 up to and including 31 December 2026. Gross SV salary per month without holiday allowance € 1,635.90",
-                "retrieved_at": "2026-09-04",
+                "quote": "These amounts are valid from 1 July 2026 up to and including 31 December 2026. Gross SV salary per month without holiday allowance €1.635,90",
+                "retrieved_at": "2026-12-11",
                 "legal_basis": "Researcher (Directive (EU) 2016/801) — required amounts valid 1 July – 31 December 2026",
-                "history": []
+                "history": [
+                  {
+                    "amount": 1635.9,
+                    "source_url": "https://ind.nl/en/required-amounts-income-requirements",
+                    "quote": "These amounts are valid from 1 July 2026 up to and including 31 December 2026. Gross SV salary per month without holiday allowance € 1,635.90",
+                    "retrieved_at": "2026-09-04",
+                    "reason": "quote-corrected",
+                    "checked_at": "2026-12-11",
+                    "note": "The IND now writes its amounts in Dutch notation (€5.942,00 where it wrote € 5,942.00); the amount did not move, and the page still gives the 2026 figures."
+                  }
+                ]
               }
             }
           ],
