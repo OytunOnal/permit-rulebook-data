@@ -704,8 +704,13 @@ describe("a resolved flag still says what it saw", () => {
       expect(header, `${name}: no url`).toMatch(/^- url: http/m);
       expect(header, `${name}: no date`).toMatch(/^- date: [0-9]{4}-[0-9]{2}-[0-9]{2}$/m);
       const hashes = header.match(/^- (old|new): ([0-9a-f]{64})$/gm) ?? [];
-      // A first sighting has no `old`; a change has both.
-      expect(hashes.length, `${name}: header hashes are missing or malformed`).toBeGreaterThan(0);
+      // A reminder fetched no page, so it has nothing to hash (Q714).
+      if (/^# Watch flag: .* — reminder-due$/m.test(header)) {
+        expect(hashes, `${name}: a reminder carries hashes of a page nobody fetched`).toEqual([]);
+      } else {
+        // A first sighting has no `old`; a change has both.
+        expect(hashes.length, `${name}: header hashes are missing or malformed`).toBeGreaterThan(0);
+      }
       // Anything a person adds comes after the machine's own lines.
       const resolved = text.indexOf("## Resolved");
       if (resolved >= 0) expect(resolved, `${name}: a resolution above the record`).toBeGreaterThan(header.length);
